@@ -1,0 +1,16 @@
+{
+  "name": "kashyap-whatsapp-service",
+  "version": "1.0.0",
+  "description": "WhatsApp Web.js microservice for Kashyap Digital CRM",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "whatsapp-web.js": "^1.26.0",
+    "qrcode": "^1.5.4",
+    "dotenv": "^16.4.5"
+  }
+}
